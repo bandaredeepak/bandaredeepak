@@ -23,7 +23,7 @@ I'm a Computer Engineering student passionate about exploring technology, Artifi
 
 🌐 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile here.
+- LinkedIn: https://www.linkedin.com/in/deepak-bandre-555065341?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - GitHub: https://github.com/bandaredeepak
 
 ---
